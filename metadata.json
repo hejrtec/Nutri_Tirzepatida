@@ -1,0 +1,8 @@
+{
+  "name": "Nutri Hélio Junior",
+  "description": "Monitoramento nutricional inteligente com IA, baseado na Tabela TACO e Guia Alimentar para a População Brasileira.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
